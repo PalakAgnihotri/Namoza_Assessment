@@ -1,0 +1,1207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Get an expert orthopaedic opinion. Book your consultation at OrthoNow Bengaluru. Specialised care for knee and back pain.">
+  <title>Book a Consultation | OrthoNow Bengaluru</title>
+  <style>
+    :root {
+      --primary: #0F172A;
+      --brand: #0D9488;
+      --brand-hover: #0F766E;
+      --cta: #F59E0B;
+      --cta-hover: #D97706;
+      --text-main: #1E293B;
+      --text-muted: #64748B;
+      --bg-light: #F8FAFC;
+      --white: #FFFFFF;
+      --error: #EF4444;
+      --success: #10B981;
+      --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+      --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+      --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+      --font-stack: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: var(--font-stack);
+      color: var(--text-main);
+      background-color: var(--bg-light);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    header {
+      background-color: var(--white);
+      border-bottom: 1px solid #E2E8F0;
+      padding: 1rem 0;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      backdrop-filter: blur(8px);
+      background-color: rgba(255, 255, 255, 0.95);
+    }
+
+    .header-content {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-weight: 800;
+      font-size: 1.25rem;
+      color: var(--primary);
+      text-decoration: none;
+    }
+
+    .logo svg {
+      width: 24px;
+      height: 24px;
+      fill: var(--brand);
+    }
+
+    .header-trust-badge {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    .dot-pulse {
+      width: 8px;
+      height: 8px;
+      background-color: var(--success);
+      border-radius: 50%;
+      display: inline-block;
+      position: relative;
+    }
+
+    .dot-pulse::after {
+      content: '';
+      position: absolute;
+      width: 8px;
+      height: 8px;
+      background-color: var(--success);
+      border-radius: 50%;
+      top: 0;
+      left: 0;
+      animation: pulse 1.8s infinite ease-in-out;
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(1); opacity: 1; }
+      100% { transform: scale(3); opacity: 0; }
+    }
+
+    .hero {
+      padding: 2.5rem 0 4rem;
+      background: linear-gradient(180deg, rgba(13, 148, 136, 0.04) 0%, rgba(255, 255, 255, 0) 100%);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 3rem;
+      align-items: start;
+    }
+
+    @media (min-width: 992px) {
+      .hero-grid {
+        grid-template-columns: 1.2fr 0.8fr;
+        gap: 4rem;
+      }
+    }
+
+    .hero-label {
+      display: inline-flex;
+      align-items: center;
+      background-color: rgba(13, 148, 136, 0.1);
+      color: var(--brand);
+      padding: 0.25rem 0.75rem;
+      border-radius: 9999px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 1.25rem;
+    }
+
+    .hero-title {
+      font-size: 2.25rem;
+      font-weight: 800;
+      color: var(--primary);
+      line-height: 1.2;
+      margin-bottom: 1rem;
+      letter-spacing: -0.02em;
+    }
+
+    @media (min-width: 768px) {
+      .hero-title {
+        font-size: 3rem;
+      }
+    }
+
+    .hero-subtitle {
+      font-size: 1.125rem;
+      color: var(--text-muted);
+      margin-bottom: 2rem;
+      max-width: 600px;
+    }
+
+    .pain-selector {
+      margin-bottom: 2rem;
+    }
+
+    .pain-selector-label {
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      margin-bottom: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .pain-tabs {
+      display: flex;
+      gap: 0.75rem;
+    }
+
+    .pain-tab {
+      flex: 1;
+      padding: 0.75rem 1rem;
+      background-color: var(--white);
+      border: 1px solid #E2E8F0;
+      border-radius: 12px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--text-main);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .pain-tab svg {
+      width: 18px;
+      height: 18px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 2;
+    }
+
+    .pain-tab.active {
+      border-color: var(--brand);
+      background-color: rgba(13, 148, 136, 0.02);
+      color: var(--brand);
+      box-shadow: 0 0 0 3px rgba(13, 148, 136, 0.15);
+    }
+
+    .value-props {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .prop-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.75rem;
+    }
+
+    .prop-icon {
+      flex-shrink: 0;
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background-color: rgba(16, 185, 129, 0.1);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--success);
+      margin-top: 0.15rem;
+    }
+
+    .prop-icon svg {
+      width: 14px;
+      height: 14px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 3;
+    }
+
+    .prop-text h4 {
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    .prop-text p {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    .trust-footer {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      border-top: 1px solid #E2E8F0;
+      padding-top: 1.5rem;
+    }
+
+    .stars {
+      display: flex;
+      color: #F59E0B;
+    }
+
+    .stars svg {
+      width: 18px;
+      height: 18px;
+      fill: currentColor;
+    }
+
+    .rating-text {
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: var(--text-main);
+    }
+
+    .rating-text span {
+      color: var(--text-muted);
+    }
+
+    .form-container {
+      background-color: var(--white);
+      border-radius: 20px;
+      border: 1px solid #E2E8F0;
+      box-shadow: var(--shadow-lg);
+      padding: 2rem;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .form-container::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, var(--brand) 0%, var(--cta) 100%);
+    }
+
+    .form-title {
+      font-size: 1.25rem;
+      font-weight: 800;
+      margin-bottom: 0.5rem;
+      color: var(--primary);
+    }
+
+    .form-subtitle {
+      font-size: 0.875rem;
+      color: var(--text-muted);
+      margin-bottom: 1.5rem;
+    }
+
+    .form-group {
+      margin-bottom: 1.25rem;
+      position: relative;
+    }
+
+    .form-control {
+      width: 100%;
+      padding: 1.1rem 1rem 0.5rem;
+      font-family: var(--font-stack);
+      font-size: 1rem;
+      border: 1px solid #CBD5E1;
+      border-radius: 8px;
+      background-color: var(--white);
+      color: var(--primary);
+      transition: border-color 0.2s, box-shadow 0.2s;
+      outline: none;
+    }
+
+    .form-control:focus {
+      border-color: var(--brand);
+      box-shadow: 0 0 0 3px rgba(13, 148, 136, 0.15);
+    }
+
+    .form-label {
+      position: absolute;
+      top: 0.85rem;
+      left: 1rem;
+      font-size: 1rem;
+      color: var(--text-muted);
+      pointer-events: none;
+      transition: all 0.2s ease;
+    }
+
+    .form-control:focus ~ .form-label,
+    .form-control:not(:placeholder-shown) ~ .form-label {
+      top: 0.3rem;
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--brand);
+    }
+
+    .phone-group .form-control {
+      padding-left: 2.6rem;
+    }
+
+    .phone-prefix {
+      position: absolute;
+      left: 1rem;
+      top: 0.88rem;
+      font-size: 1rem;
+      font-weight: 500;
+      color: var(--text-main);
+      transition: all 0.2s ease;
+      pointer-events: none;
+    }
+
+    .phone-group .form-control:focus ~ .phone-prefix,
+    .phone-group .form-control:not(:placeholder-shown) ~ .phone-prefix {
+      top: 1.1rem;
+      font-size: 1rem;
+    }
+
+    .phone-group .form-label {
+      left: 2.6rem;
+    }
+    
+    .phone-group .form-control:focus ~ .form-label,
+    .phone-group .form-control:not(:placeholder-shown) ~ .form-label {
+      left: 1rem;
+    }
+
+    .error-msg {
+      font-size: 0.75rem;
+      color: var(--error);
+      margin-top: 0.25rem;
+      display: none;
+      font-weight: 500;
+    }
+
+    .form-control.invalid {
+      border-color: var(--error);
+      background-color: rgba(239, 68, 68, 0.01);
+    }
+
+    .form-control.invalid:focus {
+      box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.15);
+    }
+
+    .btn-submit {
+      width: 100%;
+      padding: 1rem;
+      background-color: var(--cta);
+      color: var(--primary);
+      border: none;
+      border-radius: 8px;
+      font-family: var(--font-stack);
+      font-size: 1.05rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+      box-shadow: 0 4px 6px rgba(245, 158, 11, 0.2);
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
+    }
+
+    .btn-submit:hover {
+      background-color: var(--cta-hover);
+      box-shadow: 0 6px 12px rgba(217, 119, 6, 0.3);
+      transform: translateY(-1px);
+    }
+
+    .btn-submit:active {
+      transform: translateY(0);
+    }
+
+    .btn-submit svg {
+      width: 20px;
+      height: 20px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 2.5;
+      transition: transform 0.2s;
+    }
+
+    .btn-submit:hover svg {
+      transform: translateX(3px);
+    }
+
+    .form-security {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.4rem;
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      margin-top: 1rem;
+    }
+
+    .form-security svg {
+      width: 14px;
+      height: 14px;
+      fill: currentColor;
+    }
+
+    .thank-you-state {
+      display: none;
+      text-align: center;
+      animation: fadeInUp 0.4s forwards cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(15px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .success-icon {
+      width: 64px;
+      height: 64px;
+      background-color: rgba(16, 185, 129, 0.1);
+      color: var(--success);
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 1.5rem;
+    }
+
+    .success-icon svg {
+      width: 32px;
+      height: 32px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 3;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .thank-you-title {
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: var(--primary);
+      margin-bottom: 0.75rem;
+    }
+
+    .thank-you-msg {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      margin-bottom: 1.5rem;
+      line-height: 1.6;
+    }
+
+    .local-info-box {
+      background-color: var(--bg-light);
+      border-radius: 12px;
+      padding: 1.25rem;
+      text-align: left;
+      border: 1px solid #E2E8F0;
+    }
+
+    .local-info-title {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--brand);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 0.75rem;
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    .local-info-title svg {
+      width: 16px;
+      height: 16px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 2;
+    }
+
+    .clinic-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+      font-size: 0.85rem;
+      color: var(--text-main);
+    }
+
+    .clinic-list-item {
+      display: flex;
+      justify-content: space-between;
+      border-bottom: 1px dashed #E2E8F0;
+      padding-bottom: 0.4rem;
+    }
+
+    .clinic-list-item:last-child {
+      border: none;
+      padding-bottom: 0;
+    }
+
+    .clinic-name {
+      font-weight: 600;
+    }
+
+    .clinic-loc {
+      color: var(--text-muted);
+    }
+
+    .section-trust {
+      background-color: var(--white);
+      border-top: 1px solid #E2E8F0;
+      padding: 4rem 0;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 1.75rem;
+      font-weight: 800;
+      margin-bottom: 3rem;
+      color: var(--primary);
+    }
+
+    .section-title span {
+      color: var(--brand);
+    }
+
+    .grid-trust {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2rem;
+    }
+
+    @media (min-width: 768px) {
+      .grid-trust {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .trust-card {
+      text-align: center;
+      padding: 1.5rem;
+      border-radius: 12px;
+      background-color: var(--bg-light);
+      border: 1px solid #E2E8F0;
+    }
+
+    .trust-card-icon {
+      width: 48px;
+      height: 48px;
+      background-color: rgba(13, 148, 136, 0.08);
+      color: var(--brand);
+      border-radius: 10px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 1.25rem;
+    }
+
+    .trust-card-icon svg {
+      width: 24px;
+      height: 24px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 2;
+    }
+
+    .trust-card h3 {
+      font-size: 1.1rem;
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+      color: var(--primary);
+    }
+
+    .trust-card p {
+      font-size: 0.875rem;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+
+    .reviews-section {
+      padding: 4rem 0;
+      background-color: var(--bg-light);
+    }
+
+    .review-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+    }
+
+    @media (min-width: 768px) {
+      .review-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .review-card {
+      background-color: var(--white);
+      padding: 1.75rem;
+      border-radius: 16px;
+      border: 1px solid #E2E8F0;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .review-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 1rem;
+    }
+
+    .review-stars {
+      color: #F59E0B;
+      display: flex;
+    }
+
+    .review-stars svg {
+      width: 16px;
+      height: 16px;
+      fill: currentColor;
+    }
+
+    .review-text {
+      font-size: 0.95rem;
+      color: var(--text-main);
+      font-style: italic;
+      line-height: 1.6;
+      margin-bottom: 1rem;
+    }
+
+    .review-author {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    .review-author-title {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    footer {
+      background-color: var(--primary);
+      color: #94A3B8;
+      padding: 2.5rem 0;
+      font-size: 0.85rem;
+      text-align: center;
+      border-top: 1px solid #1E293B;
+    }
+
+    footer p {
+      margin-bottom: 0.5rem;
+    }
+
+    .sticky-cta-bar {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background-color: var(--white);
+      box-shadow: 0 -4px 10px rgba(0,0,0,0.08);
+      padding: 0.75rem 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      z-index: 99;
+      transform: translateY(100%);
+      transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+      border-top: 1px solid #E2E8F0;
+    }
+
+    .sticky-cta-bar.show {
+      transform: translateY(0);
+    }
+
+    .sticky-cta-info {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .sticky-cta-title {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    .sticky-cta-subtitle {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+    }
+
+    .btn-sticky-action {
+      background-color: var(--cta);
+      color: var(--primary);
+      border: none;
+      padding: 0.6rem 1rem;
+      font-weight: 700;
+      font-size: 0.85rem;
+      border-radius: 6px;
+      cursor: pointer;
+      text-decoration: none;
+      text-align: center;
+      text-transform: uppercase;
+      box-shadow: var(--shadow-sm);
+    }
+
+    @media (min-width: 768px) {
+      .sticky-cta-bar {
+        display: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <script>
+    window.dataLayer = window.dataLayer || [];
+  </script>
+
+  <header>
+    <div class="container header-content">
+      <a href="#" class="logo">
+        <svg viewBox="0 0 24 24">
+          <path d="M19 10.5V20a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-9.5a4 4 0 0 1 4-4H10V2a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v4.5h1a4 4 0 0 1 4 4zM12 3v3.5M9 13.5h6M12 10.5v6"/>
+        </svg>
+        <span>OrthoNow</span>
+      </a>
+      <div class="header-trust-badge">
+        <span class="dot-pulse"></span>
+        <span>Bengaluru Specialists Available Today</span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="hero-section">
+      <div class="container hero-grid">
+        
+        <div class="hero-copy">
+          <div class="hero-label">Bengaluru Clinic</div>
+          
+          <h1 class="hero-title" id="dynamic-headline">
+            Desk Job Back Stiffness? Or Knee Pain Stopping Your Morning Run?
+          </h1>
+          <p class="hero-subtitle" id="dynamic-subtitle">
+            Long hours at the keyboard or long commutes in ORR traffic shouldn't dictate your mobility. Get an expert orthopaedic opinion from Bengaluru's leading clinical specialists today.
+          </p>
+
+          <div class="pain-selector">
+            <div class="pain-selector-label">What best describes your pain?</div>
+            <div class="pain-tabs">
+              <button class="pain-tab active" id="tab-back" onclick="selectPain('back')">
+                <svg viewBox="0 0 24 24">
+                  <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/>
+                </svg>
+                Back Pain / Spine
+              </button>
+              <button class="pain-tab" id="tab-knee" onclick="selectPain('knee')">
+                <svg viewBox="0 0 24 24">
+                  <path d="M12 2c5.52 0 10 4.48 10 10s-4.48 10-10 10S2 17.52 2 12 6.48 2 12 2zM9 11.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3zm6 0a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3zM12 17c2.03 0 3.8-1.11 4.75-2.75h-9.5C8.2 15.89 9.97 17 12 17z"/>
+                </svg>
+                Knee / Joint Pain
+              </button>
+            </div>
+          </div>
+
+          <div class="value-props">
+            <div class="prop-item">
+              <div class="prop-icon">
+                <svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>
+              </div>
+              <div class="prop-text">
+                <h4>Top Senior Surgeons</h4>
+                <p>Consultations led by former specialists from Apollo, Fortis, and Manipal Hospitals.</p>
+              </div>
+            </div>
+            <div class="prop-item">
+              <div class="prop-icon">
+                <svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>
+              </div>
+              <div class="prop-text">
+                <h4>No Long Hospital Queues</h4>
+                <p>Get direct, private appointment slots within 24 hours at our boutique clinics.</p>
+              </div>
+            </div>
+            <div class="prop-item">
+              <div class="prop-icon">
+                <svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>
+              </div>
+              <div class="prop-text">
+                <h4>Advanced Non-Surgical Care First</h4>
+                <p>Focused on recovery through customized physiotherapy, injection therapy, and modern diagnostics.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="trust-footer">
+            <div class="stars">
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+            </div>
+            <div class="rating-text">
+              4.8★ Rating <span>(1,500+ professionals treated in Bengaluru)</span>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="form-wrapper" id="consultation-form-card">
+          <div class="form-container">
+            
+            <div id="form-block">
+              <h2 class="form-title">Book Your Consultation</h2>
+              <p class="form-subtitle">Fill in details to secure your slot at our nearest Bengaluru clinic.</p>
+              
+              <form id="consultationForm" onsubmit="handleFormSubmit(event)" novalidate>
+                <div class="form-group">
+                  <input 
+                    type="text" 
+                    id="fullName" 
+                    name="fullName" 
+                    class="form-control" 
+                    placeholder=" " 
+                    required 
+                    autocomplete="name"
+                    oninput="validateField(this)">
+                  <label for="fullName" class="form-label">Full Name</label>
+                  <div class="error-msg" id="name-error">Please enter your full name.</div>
+                </div>
+
+                <div class="form-group phone-group">
+                  <span class="phone-prefix">+91</span>
+                  <input 
+                    type="tel" 
+                    id="phone" 
+                    name="phone" 
+                    class="form-control" 
+                    placeholder=" " 
+                    required 
+                    pattern="[6-9][0-9]{9}"
+                    autocomplete="tel"
+                    oninput="validateField(this)">
+                  <label for="phone" class="form-label">Mobile Number</label>
+                  <div class="error-msg" id="phone-error">Please enter a valid 10-digit mobile number.</div>
+                </div>
+
+                <button type="submit" class="btn-submit" id="submitBtn">
+                  <span>Schedule Consultation</span>
+                  <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </button>
+              </form>
+
+              <div class="form-security">
+                <svg viewBox="0 0 24 24">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                </svg>
+                <span>No spam. Call within 15 mins for booking confirmation.</span>
+              </div>
+            </div>
+
+            <div class="thank-you-state" id="thank-you-block">
+              <div class="success-icon">
+                <svg viewBox="0 0 24 24">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+              </div>
+              <h2 class="thank-you-title">Consultation Reserved!</h2>
+              <p class="thank-you-msg">
+                Thank you <strong id="user-display-name"></strong>. We have registered your request for <strong id="user-display-pain">back pain</strong> treatment support. 
+                <br><br>
+                Our care coordinator will call you at <strong id="user-display-phone"></strong> within <strong>15 minutes</strong> to secure your calendar slot.
+              </p>
+
+              <div class="local-info-box">
+                <div class="local-info-title">
+                  <svg viewBox="0 0 24 24">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <line x1="12" y1="16" x2="12" y2="12"></line>
+                    <line x1="12" y1="8" x2="12.01" y2="8"></line>
+                  </svg>
+                  <span>Our Bengaluru Centers</span>
+                </div>
+                <div class="clinic-list">
+                  <div class="clinic-list-item">
+                    <span class="clinic-name">Indiranagar Center</span>
+                    <span class="clinic-loc">Near Metro Stn</span>
+                  </div>
+                  <div class="clinic-list-item">
+                    <span class="clinic-name">HSR Layout Center</span>
+                    <span class="clinic-loc">Sector 3, Outer Ring Rd</span>
+                  </div>
+                  <div class="clinic-list-item">
+                    <span class="clinic-name">Whitefield Center</span>
+                    <span class="clinic-loc">Opp. ITPL Main Gate</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="section-trust">
+      <div class="container">
+        <h2 class="section-title">Why Professionals Trust <span>OrthoNow</span></h2>
+        
+        <div class="grid-trust">
+          <div class="trust-card">
+            <div class="trust-card-icon">
+              <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            </div>
+            <h3>Same-day Appointments</h3>
+            <p>Designed for busy working professionals. Book during your commute; get diagnosed on your break.</p>
+          </div>
+          
+          <div class="trust-card">
+            <div class="trust-card-icon">
+              <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <h3>Senior Specialists</h3>
+            <p>Skip junior residents. Get direct access to doctors with 15+ years of core clinical and surgical expertise.</p>
+          </div>
+
+          <div class="trust-card">
+            <div class="trust-card-icon">
+              <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <h3>3 Tech-Hub Clinics</h3>
+            <p>Fully equipped diagnostic suites strategically located near Bengaluru's key commercial hubs.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="reviews-section">
+      <div class="container">
+        <h2 class="section-title">Recoveries from Desk-Related Pain</h2>
+        
+        <div class="review-grid">
+          <div class="review-card">
+            <div class="review-meta">
+              <div class="review-stars">
+                <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              </div>
+            </div>
+            <p class="review-text">
+              "Sitting 9 hours a day at my desk in HSR Layout destroyed my lower back. I couldn't sit for 30 minutes straight. The team at OrthoNow diagnosed a muscle imbalance, set up an easy physio program, and I was back to normal in two weeks."
+            </p>
+            <div class="review-author">Rahul K.</div>
+            <div class="review-author-title">Software Engineer (34), Bengaluru</div>
+          </div>
+
+          <div class="review-card">
+            <div class="review-meta">
+              <div class="review-stars">
+                <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              </div>
+            </div>
+            <p class="review-text">
+              "Knee clicks and dull pain were keeping me from my weekend runs. Got a same-day slot at the Whitefield clinic during lunch. The doctor did an ultrasound, explained the patellofemoral issue, and fixed it. Absolute lifesaver."
+            </p>
+            <div class="review-author">Anjali Sharma</div>
+            <div class="review-author-title">Senior Product Manager (41), Bengaluru</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="sticky-cta-bar" id="sticky-mobile-cta">
+    <div class="sticky-cta-info">
+      <span class="sticky-cta-title">OrthoNow Consultation</span>
+      <span class="sticky-cta-subtitle">Expert doctors in Bengaluru</span>
+    </div>
+    <button class="btn-sticky-action" onclick="scrollToForm()">Book Now</button>
+  </div>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 OrthoNow Clinics Pvt. Ltd. All rights reserved.</p>
+      <p>Locations: Indiranagar | HSR Layout | Whitefield, Bengaluru.</p>
+      <p style="font-size: 0.7rem; color: #475569; margin-top: 1rem;">Disclaimer: Consultations are provided by board-certified orthopaedic practitioners. Fast call-backs are subject to operational hours (8 AM - 8 PM).</p>
+    </div>
+  </footer>
+
+  <script>
+    const pageLoadTimestamp = Date.now();
+    let currentPainSelection = 'back';
+
+    const contentVariations = {
+      back: {
+        headline: "Desk Job Back Stiffness? Or Spine Ache Keeping You From Focus?",
+        subtitle: "Sitting for long hours at Bengaluru IT parks or sitting in traffic shouldn't dictate your comfort. Get an expert spine & back opinion at OrthoNow today."
+      },
+      knee: {
+        headline: "Clicking Knees? Or Joint Pain Stopping Your Weekend Runs?",
+        subtitle: "Whether it is stair-climbing strain in your apartment or joint stiffness from long commutes, book an expert knee evaluation at OrthoNow today."
+      }
+    };
+
+    function selectPain(type) {
+      currentPainSelection = type;
+      
+      document.getElementById('tab-back').classList.toggle('active', type === 'back');
+      document.getElementById('tab-knee').classList.toggle('active', type === 'knee');
+      
+      const headline = document.getElementById('dynamic-headline');
+      const subtitle = document.getElementById('dynamic-subtitle');
+      
+      headline.style.opacity = 0;
+      subtitle.style.opacity = 0;
+      
+      setTimeout(() => {
+        headline.textContent = contentVariations[type].headline;
+        subtitle.textContent = contentVariations[type].subtitle;
+        headline.style.opacity = 1;
+        subtitle.style.opacity = 1;
+      }, 150);
+    }
+
+    function scrollToForm() {
+      const formCard = document.getElementById('consultation-form-card');
+      formCard.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+
+    function validateField(input) {
+      let isValid = true;
+      
+      if (input.id === 'fullName') {
+        const errorDiv = document.getElementById('name-error');
+        isValid = input.value.trim().length >= 2;
+        errorDiv.style.display = isValid ? 'none' : 'block';
+        input.classList.toggle('invalid', !isValid);
+      }
+      
+      if (input.id === 'phone') {
+        const errorDiv = document.getElementById('phone-error');
+        const phoneRegex = /^[6-9][0-9]{9}$/;
+        isValid = phoneRegex.test(input.value.trim());
+        errorDiv.style.display = isValid ? 'none' : 'block';
+        input.classList.toggle('invalid', !isValid);
+      }
+      
+      return isValid;
+    }
+
+    function handleFormSubmit(event) {
+      event.preventDefault();
+      
+      const nameInput = document.getElementById('fullName');
+      const phoneInput = document.getElementById('phone');
+      
+      const isNameValid = validateField(nameInput);
+      const isPhoneValid = validateField(phoneInput);
+      
+      if (!isNameValid || !isPhoneValid) {
+        return;
+      }
+      
+      const submissionTime = Date.now();
+      const timeToSubmitSeconds = Math.round((submissionTime - pageLoadTimestamp) / 1000);
+      
+      const clientName = nameInput.value.trim();
+      const clientPhone = phoneInput.value.trim();
+      
+      window.dataLayer.push({
+        event: 'consultation_form_submitted',
+        lead_pain_segment: currentPainSelection,
+        lead_city: 'Bengaluru',
+        form_fill_duration_seconds: timeToSubmitSeconds,
+        timestamp: new Date().toISOString()
+      });
+
+      console.log('GTM dataLayer.push fired:', {
+        event: 'consultation_form_submitted',
+        lead_pain_segment: currentPainSelection,
+        lead_city: 'Bengaluru',
+        form_fill_duration_seconds: timeToSubmitSeconds,
+        timestamp: new Date().toISOString()
+      });
+      
+      const formBlock = document.getElementById('form-block');
+      const thankYouBlock = document.getElementById('thank-you-block');
+      
+      formBlock.style.opacity = 1;
+      formBlock.style.transition = 'opacity 0.25s ease-out';
+      formBlock.style.opacity = 0;
+      
+      setTimeout(() => {
+        formBlock.style.display = 'none';
+        
+        document.getElementById('user-display-name').textContent = clientName;
+        document.getElementById('user-display-phone').textContent = '+91 ' + clientPhone;
+        document.getElementById('user-display-pain').textContent = currentPainSelection === 'back' ? 'spine/back pain' : 'knee/joint pain';
+        
+        thankYouBlock.style.display = 'block';
+      }, 250);
+    }
+
+    window.addEventListener('scroll', function() {
+      const formCard = document.getElementById('consultation-form-card');
+      const stickyCta = document.getElementById('sticky-mobile-cta');
+      
+      if (!formCard || !stickyCta) return;
+      
+      const rect = formCard.getBoundingClientRect();
+      const isFormOutOfView = rect.bottom < 0;
+      
+      if (isFormOutOfView) {
+        stickyCta.classList.add('show');
+      } else {
+        stickyCta.classList.remove('show');
+      }
+    });
+
+    document.getElementById('dynamic-headline').style.transition = 'opacity 0.15s ease-in-out';
+    document.getElementById('dynamic-subtitle').style.transition = 'opacity 0.15s ease-in-out';
+  </script>
+</body>
+</html>
